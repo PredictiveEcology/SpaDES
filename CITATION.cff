@@ -8,7 +8,7 @@ message: 'To cite package "SpaDES" in publications use:'
 type: software
 license: GPL-3.0-only
 title: 'SpaDES: Develop and Run Spatially Explicit Discrete Event Simulation Models'
-version: 2.0.11.9006
+version: 2.1.0
 abstract: Metapackage for implementing a variety of event-based models, with a focus
   on spatially explicit models. These include raster-based, event-based, and agent-based
   models. The core simulation components (provided by 'SpaDES.core') are built upon
@@ -29,7 +29,7 @@ authors:
   orcid: https://orcid.org/0000-0002-6914-8316
 repository-code: https://github.com/PredictiveEcology/SpaDES
 url: https://spades.predictiveecology.org
-date-released: '2024-04-16'
+date-released: '2026-12-14'
 contact:
 - family-names: Chubaty
   given-names: Alex M
