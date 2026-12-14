@@ -23,7 +23,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">SpaDES</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">2.0.11.9006</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">2.1.0</span>
       </span>
     </div>
 
@@ -64,11 +64,12 @@
     </div>
 
     <div class="section level2">
-<h2 class="page-header" data-toc-text="development version" id="spades-development-version">SpaDES (development version)<a class="anchor" aria-label="anchor" href="#spades-development-version"></a></h2>
+<h2 class="page-header" data-toc-text="2.1.0" id="spades-210">SpaDES 2.1.0<a class="anchor" aria-label="anchor" href="#spades-210"></a></h2>
 <ul><li>renamed <code>master</code> branch as <code>main</code> (<a href="https://github.com/PredictiveEcology/SpaDES/issues/366" class="external-link">#366</a>)</li>
 <li>drop support for R 4.2: every package in <code>Imports</code> already requires R &gt;= 4.3, so SpaDES was not installable on 4.2 despite advertising it.</li>
 <li>
-<code>quickPlot</code> is no longer a dependency, and <code><a href="https://spades.predictiveecology.org">library(SpaDES)</a></code> no longer attaches it (<a href="https://github.com/PredictiveEcology/SpaDES/issues/367" class="external-link">#367</a>). quickPlot will be archived; plot with <code><a href="https://spades-core.predictiveecology.org/reference/Plot.html" class="external-link">SpaDES.core::Plot()</a></code>. This also removes the load-time warning that <code><a href="https://spades-core.predictiveecology.org/reference/Plot.html" class="external-link">SpaDES.core::Plot</a></code> was being replaced.</li>
+<code>quickPlot</code> is no longer a dependency, and <code><a href="https://spades.predictiveecology.org">library(SpaDES)</a></code> no longer attaches it (<a href="https://github.com/PredictiveEcology/SpaDES/issues/367" class="external-link">#367</a>). quickPlot is being phased out; plot with <code><a href="https://spades-core.predictiveecology.org/reference/Plot.html" class="external-link">SpaDES.core::Plot()</a></code>. This also removes the load-time warning that <code><a href="https://spades-core.predictiveecology.org/reference/Plot.html" class="external-link">SpaDES.core::Plot</a></code> was being replaced.</li>
+<li>README rewritten around the training manual, with current packages, installation instructions and publications that use SpaDES (<a href="https://github.com/PredictiveEcology/SpaDES/issues/361" class="external-link">#361</a>, <a href="https://github.com/PredictiveEcology/SpaDES/issues/374" class="external-link">#374</a>).</li>
 </ul></div>
     <div class="section level2">
 <h2 class="page-header" data-toc-text="2.0.11" id="spades-v2011">SpaDES v2.0.11<small>2024-04-17</small><a class="anchor" aria-label="anchor" href="#spades-v2011"></a></h2>
