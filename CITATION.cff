@@ -1,0 +1,200 @@
+# ------------------------------------------------
+# CITATION.cff file created with {cffr} R package
+# See also: https://docs.ropensci.org/cffr/
+# ------------------------------------------------
+ 
+cff-version: 1.2.0
+message: 'To cite package "SpaDES" in publications use:'
+type: software
+license: GPL-3.0-only
+title: 'SpaDES: Develop and Run Spatially Explicit Discrete Event Simulation Models'
+version: 2.0.11.9006
+abstract: Metapackage for implementing a variety of event-based models, with a focus
+  on spatially explicit models. These include raster-based, event-based, and agent-based
+  models. The core simulation components (provided by 'SpaDES.core') are built upon
+  a discrete event simulation (DES; see Matloff (2011) ch 7.8.3 <https://nostarch.com/artofr.htm>)
+  framework that facilitates modularity, and easily enables the user to include additional
+  functionality by running user-built simulation modules (see also 'SpaDES.tools').
+  Included are caching methods for reproducible simulations (via 'reproducible').
+  Tools for running simulation experiments are provided by 'SpaDES.experiment'. Additional
+  functionality is provided by the 'SpaDES.addins' and 'SpaDES.shiny' packages.
+authors:
+- family-names: Chubaty
+  given-names: Alex M
+  email: achubaty@for-cast.ca
+  orcid: https://orcid.org/0000-0001-7146-8135
+- family-names: McIntire
+  given-names: Eliot J B
+  email: eliot.mcintire@nrcan-rncan.gc.ca
+  orcid: https://orcid.org/0000-0002-6914-8316
+repository-code: https://github.com/PredictiveEcology/SpaDES
+url: https://spades.predictiveecology.org
+date-released: '2024-04-16'
+contact:
+- family-names: Chubaty
+  given-names: Alex M
+  email: achubaty@for-cast.ca
+  orcid: https://orcid.org/0000-0001-7146-8135
+keywords:
+- r-package
+- simulation-framework
+- simulation-toolkit
+- spatially-explicit-models
+references:
+- type: software
+  title: 'R: A Language and Environment for Statistical Computing'
+  notes: Depends
+  url: https://www.R-project.org/
+  authors:
+  - name: R Core Team
+    website: https://ror.org/02zz1nj61
+  institution:
+    name: R Foundation for Statistical Computing
+    website: https://ror.org/05qewa988
+    address: Vienna, Austria
+  year: '2026'
+  doi: 10.32614/R.manuals
+  version: '>= 4.3'
+- type: software
+  title: 'R: A Language and Environment for Statistical Computing'
+  notes: Imports
+  authors:
+  - name: R Core Team
+    website: https://ror.org/02zz1nj61
+  institution:
+    name: R Foundation for Statistical Computing
+    website: https://ror.org/05qewa988
+    address: Vienna, Austria
+  year: '2026'
+  doi: 10.32614/R.manuals
+- type: software
+  title: 'reproducible: Enhance Reproducibility of R Code'
+  notes: Imports
+  url: https://reproducible.predictiveecology.org
+  repository: https://CRAN.R-project.org/package=reproducible
+  authors:
+  - family-names: McIntire
+    given-names: Eliot J B
+    email: eliot.mcintire@canada.ca
+    orcid: https://orcid.org/0000-0002-6914-8316
+  - family-names: Chubaty
+    given-names: Alex M
+    email: achubaty@for-cast.ca
+    orcid: https://orcid.org/0000-0001-7146-8135
+  year: '2026'
+  doi: 10.32614/CRAN.package.reproducible
+  version: '>= 2.0.10'
+- type: software
+  title: 'SpaDES.core: Core Utilities for Developing and Running Spatially Explicit
+    Discrete Event Models'
+  notes: Imports
+  url: https://spades-core.predictiveecology.org/
+  repository: https://CRAN.R-project.org/package=SpaDES.core
+  authors:
+  - family-names: Chubaty
+    given-names: Alex M
+    email: achubaty@for-cast.ca
+    orcid: https://orcid.org/0000-0001-7146-8135
+  - family-names: McIntire
+    given-names: Eliot J B
+    email: eliot.mcintire@canada.ca
+    orcid: https://orcid.org/0000-0002-6914-8316
+  year: '2026'
+  doi: 10.32614/CRAN.package.SpaDES.core
+  version: '>= 2.0.3'
+- type: software
+  title: 'SpaDES.tools: Additional Tools for Developing Spatially Explicit Discrete
+    Event Simulation (SpaDES) Models'
+  notes: Imports
+  url: https://spades-tools.predictiveecology.org
+  repository: https://CRAN.R-project.org/package=SpaDES.tools
+  authors:
+  - family-names: McIntire
+    given-names: Eliot J B
+    email: eliot.mcintire@nrcan-rncan.gc.ca
+    orcid: https://orcid.org/0000-0002-6914-8316
+  - family-names: Chubaty
+    given-names: Alex M
+    email: achubaty@for-cast.ca
+    orcid: https://orcid.org/0000-0001-7146-8135
+  year: '2026'
+  doi: 10.32614/CRAN.package.SpaDES.tools
+  version: '>= 2.0.5'
+- type: software
+  title: 'covr: Test Coverage for Packages'
+  notes: Suggests
+  url: https://covr.r-lib.org
+  repository: https://CRAN.R-project.org/package=covr
+  authors:
+  - family-names: Hester
+    given-names: Jim
+    email: james.f.hester@gmail.com
+  year: '2026'
+  doi: 10.32614/CRAN.package.covr
+- type: software
+  title: 'knitr: A General-Purpose Package for Dynamic Report Generation in R'
+  notes: Suggests
+  url: https://yihui.org/knitr/
+  repository: https://CRAN.R-project.org/package=knitr
+  authors:
+  - family-names: Xie
+    given-names: Yihui
+    email: xie@yihui.name
+    orcid: https://orcid.org/0000-0003-0645-5666
+  year: '2026'
+  doi: 10.32614/CRAN.package.knitr
+- type: software
+  title: 'rmarkdown: Dynamic Documents for R'
+  notes: Suggests
+  url: https://pkgs.rstudio.com/rmarkdown/
+  repository: https://CRAN.R-project.org/package=rmarkdown
+  authors:
+  - family-names: Allaire
+    given-names: JJ
+    email: jj@posit.co
+  - family-names: Xie
+    given-names: Yihui
+    email: xie@yihui.name
+    orcid: https://orcid.org/0000-0003-0645-5666
+  - family-names: Dervieux
+    given-names: Christophe
+    email: cderv@posit.co
+    orcid: https://orcid.org/0000-0003-4474-2498
+  - family-names: McPherson
+    given-names: Jonathan
+    email: jonathan@posit.co
+  - family-names: Luraschi
+    given-names: Javier
+  - family-names: Ushey
+    given-names: Kevin
+    email: kevin@posit.co
+  - family-names: Atkins
+    given-names: Aron
+    email: aron@posit.co
+  - family-names: Wickham
+    given-names: Hadley
+    email: hadley@posit.co
+  - family-names: Cheng
+    given-names: Joe
+    email: joe@posit.co
+  - family-names: Chang
+    given-names: Winston
+    email: winston@posit.co
+  - family-names: Iannone
+    given-names: Richard
+    email: rich@posit.co
+    orcid: https://orcid.org/0000-0003-3925-190X
+  year: '2026'
+  doi: 10.32614/CRAN.package.rmarkdown
+- type: software
+  title: 'testthat: Unit Testing for R'
+  notes: Suggests
+  url: https://testthat.r-lib.org
+  repository: https://CRAN.R-project.org/package=testthat
+  authors:
+  - family-names: Wickham
+    given-names: Hadley
+    email: hadley@posit.co
+  year: '2026'
+  doi: 10.32614/CRAN.package.testthat
+
