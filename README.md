@@ -31,6 +31,7 @@ The simulation engine is in [`SpaDES.core`](https://spades-core.predictiveecolog
 ## Publications using SpaDES
 
 - Caron et al. (2027). LandRCBM: Bridging forest dynamics and carbon accounting to advance forest carbon predictions. *Ecological Modelling*. <https://doi.org/10.1016/j.ecolmodel.2026.111882>
+- Raymundo et al. (2024). Climate-sensitive forecasts of marked short-term and long-term changes in the distributions or abundances of Northwestern boreal landbirds. *Climate Change Ecology*. <https://doi.org/10.1016/j.ecochg.2023.100079>
 - Stewart et al. (2023). Climate-informed forecasts reveal dramatic local habitat shifts and population uncertainty for northern boreal caribou. *Ecological Applications*. <https://doi.org/10.1002/eap.2816>
 - Micheletti et al. (2023). Will this umbrella leak? A caribou umbrella index for boreal landbird conservation. *Conservation Science and Practice*. <https://doi.org/10.1111/csp2.12908>
 - Barros et al. (2023). Empowering ecological modellers with a PERFICT workflow: Seamlessly linking data, parameterisation, prediction, validation and visualisation. *Methods in Ecology and Evolution*. <https://doi.org/10.1111/2041-210x.14034>
