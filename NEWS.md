@@ -1,11 +1,13 @@
-# SpaDES (development version)
+# SpaDES 2.1.0
 
 * renamed `master` branch as `main` (#366)
 * drop support for R 4.2: every package in `Imports` already requires R >= 4.3,
   so SpaDES was not installable on 4.2 despite advertising it.
 * `quickPlot` is no longer a dependency, and `library(SpaDES)` no longer attaches
-  it (#367). quickPlot will be archived; plot with `SpaDES.core::Plot()`. This
+  it (#367). quickPlot is being phased out; plot with `SpaDES.core::Plot()`. This
   also removes the load-time warning that `SpaDES.core::Plot` was being replaced.
+* README rewritten around the training manual, with current packages,
+  installation instructions and publications that use SpaDES (#361, #374).
 
 # SpaDES v2.0.11
 
