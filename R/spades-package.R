@@ -17,15 +17,12 @@
 #' <https://nostarch.com/artofr.htm>) framework that facilitates
 #' modularity, and easily enables the user to include additional functionality by
 #' running user-built simulation modules (see also \pkg{SpaDES.tools}).
-#' Included are numerous tools to visualize rasters and other maps (via \pkg{quickPlot}),
-#' and caching methods for reproducible simulations (via \pkg{reproducible}).
+#' Included are caching methods for reproducible simulations (via \pkg{reproducible}).
 #' Additional functionality is provided by the suggested \pkg{SpaDES.addins} and
 #' `SpaDES.shiny` packages (see below).
 #'
 #' Bug reports:
 #' \itemize{
-#'   \item `quickPlot` package:
-#'         <https://github.com/PredictiveEcology/quickPlot/issues>
 #'   \item `reproducible` package:
 #'         <https://github.com/PredictiveEcology/reproducible/issues>
 #'   \item `SpaDES.addins` package:
@@ -62,10 +59,6 @@
 #' Utilities for developing and running `shiny`-based app interfaces to
 #' `SpaDES` simulations.
 #'
-#' @section The `quickPlot` package:
-#'
-#' The core `SpaDES` plotting engine, build upon speed and modularity.
-#'
 #' @section The `reproducible` package:
 #'
 #' Provides several aspects of reproducible simulations, including simulation caching.
@@ -79,7 +72,6 @@
 # See \url{https://r-pkgs.org/namespace.html#imports}
 
 #' @import methods
-#' @rawNamespace import(quickPlot, except = Plot)
 #' @import reproducible
 #' @import SpaDES.core
 #' @import SpaDES.tools

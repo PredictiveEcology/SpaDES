@@ -16,15 +16,12 @@ are built upon a discrete event simulation (DES; see Matloff (2011) ch 7.8.3
 \url{https://nostarch.com/artofr.htm}) framework that facilitates
 modularity, and easily enables the user to include additional functionality by
 running user-built simulation modules (see also \pkg{SpaDES.tools}).
-Included are numerous tools to visualize rasters and other maps (via \pkg{quickPlot}),
-and caching methods for reproducible simulations (via \pkg{reproducible}).
+Included are caching methods for reproducible simulations (via \pkg{reproducible}).
 Additional functionality is provided by the suggested \pkg{SpaDES.addins} and
 \code{SpaDES.shiny} packages (see below).
 
 Bug reports:
 \itemize{
-\item \code{quickPlot} package:
-\url{https://github.com/PredictiveEcology/quickPlot/issues}
 \item \code{reproducible} package:
 \url{https://github.com/PredictiveEcology/reproducible/issues}
 \item \code{SpaDES.addins} package:
@@ -69,12 +66,6 @@ Utilities for developing and running \code{shiny}-based app interfaces to
 \code{SpaDES} simulations.
 }
 
-\section{The \code{quickPlot} package}{
-
-
-The core \code{SpaDES} plotting engine, build upon speed and modularity.
-}
-
 \section{The \code{reproducible} package}{
 
 
@@ -103,7 +94,7 @@ Other contributors:
 \itemize{
   \item Yong Luo \email{yluo1@lakeheadu.ca} [contributor]
   \item Steve Cumming \email{Steve.Cumming@sbf.ulaval.ca} [contributor]
-  \item His Majesty the Queen in Right of Canada, as represented by the Minister of Natural Resources Canada [copyright holder]
+  \item His Majesty the King in Right of Canada, as represented by the Minister of Natural Resources Canada [copyright holder]
 }
 
 }
