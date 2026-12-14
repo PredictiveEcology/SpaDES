@@ -28,6 +28,18 @@ The simulation engine is in [`SpaDES.core`](https://spades-core.predictiveecolog
 - [PredictiveEcology apps](https://apps.predictiveecology.org/): interactive results from SpaDES projects.
 - [SpaDES 4 Dummies](https://ceresbarros.github.io/SpaDES4Dummies/): a short, gentle introduction.
 
+## Publications using SpaDES
+
+- Caron et al. (2027). LandRCBM: Bridging forest dynamics and carbon accounting to advance forest carbon predictions. *Ecological Modelling*. <https://doi.org/10.1016/j.ecolmodel.2026.111882>
+- Stewart et al. (2023). Climate-informed forecasts reveal dramatic local habitat shifts and population uncertainty for northern boreal caribou. *Ecological Applications*. <https://doi.org/10.1002/eap.2816>
+- Micheletti et al. (2023). Will this umbrella leak? A caribou umbrella index for boreal landbird conservation. *Conservation Science and Practice*. <https://doi.org/10.1111/csp2.12908>
+- Barros et al. (2023). Empowering ecological modellers with a PERFICT workflow: Seamlessly linking data, parameterisation, prediction, validation and visualisation. *Methods in Ecology and Evolution*. <https://doi.org/10.1111/2041-210x.14034>
+- McIntire et al. (2022). PERFICT: A re-imagined foundation for predictive ecology. *Ecology Letters*. <https://doi.org/10.1111/ele.13994>
+- Boisvenue et al. (2022). Managing forest carbon and landscape capacities. *Environmental Research Letters*. <https://doi.org/10.1088/1748-9326/ac9919>
+- Micheletti et al. (2021). Assessing pathways of climate change effects in SpaDES: An application to boreal landbirds of Northwest Territories Canada. *Frontiers in Ecology and Evolution*. <https://doi.org/10.3389/fevo.2021.679673>
+- Bauduin et al. (2019). NetLogoR: a package to build and run spatially explicit agent-based models in R. *Ecography*. <https://doi.org/10.1111/ecog.04516>
+- Bauduin et al. (2018). Compensatory conservation measures for an endangered caribou population under climate change. *Scientific Reports*. <https://doi.org/10.1038/s41598-018-34822-9>
+
 ## Installation
 
 Packages are published on the PredictiveEcology r-universe, which has the latest versions for Windows, macOS and Linux.
