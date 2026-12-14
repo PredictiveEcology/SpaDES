@@ -3,6 +3,5 @@
 import(SpaDES.core)
 import(SpaDES.tools)
 import(methods)
-import(quickPlot)
 import(reproducible)
 importFrom(utils,packageVersion)

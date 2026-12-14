@@ -15,7 +15,7 @@
 Metapackage for implementing a variety of event-based models, with a focus on spatially explicit models.
 These include raster-based, event-based, and agent-based models.
 The core simulation components (provided by [`SpaDES.core`](https://spades-core.predictiveecology.org/)) are built upon a discrete event simulation (DES) framework that facilitates modularity, and easily enables the user to include additional functionality by running user-built simulation modules (see also [`SpaDES.tools`](https://spades-tools.predictiveecology.org/) and [`SpaDES.experiment`](https://spades-experiment.predictiveecology.org/)).
-Included are numerous tools to visualize rasters and other maps (via [`quickPlot`](https://quickplot.predictiveecology.org/)), and caching methods for reproducible simulations (via [`reproducible`](https://reproducible.predictiveecology.org/)).
+Included are caching methods for reproducible simulations (via [`reproducible`](https://reproducible.predictiveecology.org/)).
 Additional functionality is provided by the [`SpaDES.addins`](https://spades-addins.predictiveecology.org/) and [`SpaDES.shiny`](https://spades-shiny.predictiveecology.org/) packages.
 
 ![](https://github.com/PredictiveEcology/SpaDES/raw/main/man/figures/lcc05.png)
@@ -41,8 +41,6 @@ Additional functionality is provided by the [`SpaDES.addins`](https://spades-add
 **`SpaDES` metapackage:** [https://SpaDES.PredictiveEcology.org](https://SpaDES.PredictiveEcology.org)
 
 **Other `SpaDES` packages:**
-
-- `quickPlot`: https://quickplot.predictiveecology.org/ [![Codecov test coverage](https://codecov.io/gh/PredictiveEcology/quickPlot/branch/main/graph/badge.svg)](https://app.codecov.io/gh/PredictiveEcology/quickPlot?branch=main)
 
 - `reproducible`: https://reproducible.predictiveecology.org/ [![Codecov test coverage](https://codecov.io/gh/PredictiveEcology/reproducible/branch/main/graph/badge.svg)](https://app.codecov.io/gh/PredictiveEcology/reproducible?branch=main)
 
@@ -147,7 +145,6 @@ Bug reports should be reported to the specific package in question rather than t
 Contact us via the package's GitHub site:
 
 - [LandR](https://github.com/PredictiveEcology/LandR/issues) 
-- [quickPlot](https://github.com/PredictiveEcology/quickPlot/issues) 
 - [Require](https://github.com/PredictiveEcology/Require/issues) 
 - [reproducible](https://github.com/PredictiveEcology/reproducible/issues) 
 - [SpaDES.addins](https://github.com/PredictiveEcology/SpaDES.addins/issues) 

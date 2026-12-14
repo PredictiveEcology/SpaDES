@@ -8,8 +8,7 @@ Description: Metapackage for implementing a variety of event-based models, with
     see Matloff (2011) ch 7.8.3 <https://nostarch.com/artofr.htm>)
     framework that facilitates modularity, and easily enables the user to
     include additional functionality by running user-built simulation modules
-    (see also 'SpaDES.tools'). Included are numerous tools to visualize rasters
-    and other maps (via 'quickPlot'), and caching methods for reproducible
+    (see also 'SpaDES.tools'). Included are caching methods for reproducible
     simulations (via 'reproducible'). Tools for running simulation experiments are
     provided by 'SpaDES.experiment'. Additional functionality is provided by
     the 'SpaDES.addins' and 'SpaDES.shiny' packages.
@@ -17,7 +16,7 @@ URL:
     https://spades.predictiveecology.org,
     https://github.com/PredictiveEcology/SpaDES
 Date: 2024-04-16
-Version: 2.0.11.9001
+Version: 2.0.11.9003
 Authors@R: c(
     person("Alex M", "Chubaty", email = "achubaty@for-cast.ca",
            role = c("aut", "cre"), comment = c(ORCID = "0000-0001-7146-8135")),
@@ -35,7 +34,6 @@ Depends:
     R (>= 4.3)
 Imports:
     methods,
-    quickPlot (>= 1.0.2),
     reproducible (>= 2.0.10),
     SpaDES.core (>= 2.0.3),
     SpaDES.tools (>= 2.0.5),
@@ -46,7 +44,6 @@ Suggests:
     rmarkdown,
     testthat
 Remotes:
-    PredictiveEcology/quickPlot@development,
     PredictiveEcology/reproducible@development,
     PredictiveEcology/SpaDES.core@development,
     PredictiveEcology/SpaDES.tools@development,
