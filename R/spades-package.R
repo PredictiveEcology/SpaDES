@@ -79,7 +79,7 @@
 # See \url{https://r-pkgs.org/namespace.html#imports}
 
 #' @import methods
-#' @import quickPlot
+#' @rawNamespace import(quickPlot, except = Plot)
 #' @import reproducible
 #' @import SpaDES.core
 #' @import SpaDES.tools
