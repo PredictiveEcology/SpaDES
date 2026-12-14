@@ -1,3 +1,5 @@
+# SpaDES (development version)
+
 # SpaDES 2.1.0
 
 * renamed `master` branch as `main` (#366)
