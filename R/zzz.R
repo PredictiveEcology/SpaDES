@@ -17,7 +17,7 @@
 
 #' @importFrom utils packageVersion
 .onAttach <- function(libname, pkgname) {
-  pkgs <- c("reproducible", "SpaDES.core", "SpaDES.tools")
+  pkgs <- c("reproducible", "SpaDES.core", "SpaDES.tools", "SpaDES.project")
             # "SpaDES.experiment", "SpaDES.addins", "SpaDES.shiny")
 
   needed <- pkgs[!.isAttached(pkgs)]
