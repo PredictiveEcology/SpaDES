@@ -28,6 +28,8 @@ Bug reports:
 \url{https://github.com/PredictiveEcology/SpaDES.addins/issues}
 \item \code{SpaDES.core} package:
 \url{https://github.com/PredictiveEcology/SpaDES.core/issues}
+\item \code{SpaDES.project} package:
+\url{https://github.com/PredictiveEcology/SpaDES.project/issues}
 \item \code{SpaDES.shiny} package:
 \url{https://github.com/PredictiveEcology/SpaDES.shiny/issues}
 \item \code{SpaDES.tools} package:
@@ -51,6 +53,13 @@ See \link[SpaDES.core:SpaDES.core-package]{SpaDES.core::SpaDES.core-package}, an
 
 Additional utilities for developing ecological simulation models.
 See \link[SpaDES.tools:SpaDES.tools-package]{SpaDES.tools::SpaDES.tools-package}.
+}
+
+\section{The \code{SpaDES.project} package}{
+
+
+Sets up and runs whole projects: modules, packages, paths and options.
+See \link[SpaDES.project:SpaDES.project-package]{SpaDES.project::SpaDES.project-package}.
 }
 
 \section{The \code{SpaDES.addins} package}{

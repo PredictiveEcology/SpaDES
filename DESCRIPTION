@@ -9,14 +9,15 @@ Description: Metapackage for implementing a variety of event-based models, with
     framework that facilitates modularity, and easily enables the user to
     include additional functionality by running user-built simulation modules
     (see also 'SpaDES.tools'). Included are caching methods for reproducible
-    simulations (via 'reproducible'). Tools for running simulation experiments are
+    simulations (via 'reproducible'), and projects are set up with
+    'SpaDES.project'. Tools for running simulation experiments are
     provided by 'SpaDES.experiment'. Additional functionality is provided by
     the 'SpaDES.addins' and 'SpaDES.shiny' packages.
 URL:
     https://spades.predictiveecology.org,
     https://github.com/PredictiveEcology/SpaDES
 Date: 2026-12-14
-Version: 2.1.0.9000
+Version: 2.1.0.9001
 Authors@R: c(
     person("Alex M", "Chubaty", email = "achubaty@for-cast.ca",
            role = c("aut", "cre"), comment = c(ORCID = "0000-0001-7146-8135")),
@@ -36,6 +37,7 @@ Imports:
     methods,
     reproducible (>= 2.0.10),
     SpaDES.core (>= 2.0.3),
+    SpaDES.project,
     SpaDES.tools (>= 2.0.5),
     utils
 Suggests:
@@ -46,6 +48,7 @@ Suggests:
 Remotes:
     PredictiveEcology/reproducible@development,
     PredictiveEcology/SpaDES.core@development,
+    PredictiveEcology/SpaDES.project@development,
     PredictiveEcology/SpaDES.tools@development,
 Encoding: UTF-8
 Language: en-CA

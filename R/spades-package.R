@@ -29,6 +29,8 @@
 #'         <https://github.com/PredictiveEcology/SpaDES.addins/issues>
 #'   \item `SpaDES.core` package:
 #'         <https://github.com/PredictiveEcology/SpaDES.core/issues>
+#'   \item `SpaDES.project` package:
+#'         <https://github.com/PredictiveEcology/SpaDES.project/issues>
 #'   \item `SpaDES.shiny` package:
 #'         <https://github.com/PredictiveEcology/SpaDES.shiny/issues>
 #'   \item `SpaDES.tools` package:
@@ -49,6 +51,11 @@
 #'
 #' Additional utilities for developing ecological simulation models.
 #' See [SpaDES.tools::SpaDES.tools-package].
+#'
+#' @section The `SpaDES.project` package:
+#'
+#' Sets up and runs whole projects: modules, packages, paths and options.
+#' See [SpaDES.project::SpaDES.project-package].
 #'
 #' @section The `SpaDES.addins` package:
 #'
@@ -75,6 +82,7 @@
 #' @import reproducible
 #' @import SpaDES.core
 #' @import SpaDES.tools
+#' @importFrom SpaDES.project setupProject
 NULL
 
 ## NOTE: SpaDES.addins moved to Suggests Feb 2021

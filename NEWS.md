@@ -1,5 +1,7 @@
 # SpaDES (development version)
 
+* `SpaDES.project` added to Imports; `library(SpaDES)` now attaches it too.
+
 # SpaDES 2.1.0
 
 * renamed `master` branch as `main` (#366)
