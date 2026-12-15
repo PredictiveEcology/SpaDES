@@ -1,7 +1,6 @@
 # SpaDES (development version)
 
 * `SpaDES.project` added to Imports; `library(SpaDES)` now attaches it too.
-* SpaDES now needs R >= 4.4 (was 4.3), because `SpaDES.project` does (#371).
 
 # SpaDES 2.1.0
 
