@@ -20,8 +20,8 @@ jobs:
       # is platform-dependent and not monotone: on ubuntu-latest oldrel-4 and
       # oldrel-5 both resolve to 4.1.3 and R 4.2 is unreachable entirely, and
       # on ubuntu-22.04 oldrel-4 gives R 3.6.3. DESCRIPTION declares
-      # R (>= 4.4), because SpaDES.project does, so the 4.3 leg was dropped:
-      # nothing installs there. 4.4 is both the declared floor and the oldest
-      # leg the matrix runs.
+      # R (>= 4.3): every Import, SpaDES.project included, declares 4.3, and
+      # 4.3 is both the declared floor and the oldest leg the matrix runs.
       extra-config: |
-        [{"config": {"os": "ubuntu-latest", "nosuggests": false, "r": "4.4"}}]
+        [{"config": {"os": "ubuntu-latest", "nosuggests": false, "r": "4.4"}},
+         {"config": {"os": "ubuntu-latest", "nosuggests": false, "r": "4.3"}}]
