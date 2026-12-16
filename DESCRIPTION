@@ -17,12 +17,12 @@ URL:
     https://spades.predictiveecology.org,
     https://github.com/PredictiveEcology/SpaDES
 Date: 2026-12-14
-Version: 2.1.0.9003
+Version: 2.1.0.9005
 Authors@R: c(
     person("Alex M", "Chubaty", email = "achubaty@for-cast.ca",
-           role = c("aut", "cre"), comment = c(ORCID = "0000-0001-7146-8135")),
+           role = c("aut"), comment = c(ORCID = "0000-0001-7146-8135")),
     person("Eliot J B", "McIntire", email = "eliot.mcintire@nrcan-rncan.gc.ca",
-           role = c("aut"), comment = c(ORCID = "0000-0002-6914-8316")),
+           role = c("aut", "cre"), comment = c(ORCID = "0000-0002-6914-8316")),
     person("Yong", "Luo", email = "yluo1@lakeheadu.ca",
            role = c("ctb")),
     person("Steve", "Cumming", email = "Steve.Cumming@sbf.ulaval.ca",

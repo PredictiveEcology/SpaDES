@@ -1,6 +1,7 @@
 # SpaDES (development version)
 
 * `SpaDES.project` added to Imports; `library(SpaDES)` now attaches it too.
+* Eliot McIntire is now the maintainer (was Alex Chubaty, who remains an author).
 
 # SpaDES 2.1.0
 
